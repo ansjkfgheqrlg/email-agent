@@ -74,5 +74,6 @@ async def stripe_webhook(request: Request):
 
 
 @app.get("/health")
+@app.head("/health")
 def health():
     return {"status": "online"}
